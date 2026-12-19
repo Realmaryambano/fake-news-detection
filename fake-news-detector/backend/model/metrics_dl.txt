@@ -1,0 +1,32 @@
+Epoch 1: loss 0.3217, validation accuracy 0.9073
+Epoch 2: loss 0.1525, validation accuracy 0.9468
+Epoch 3: loss 0.1096, validation accuracy 0.9516
+Epoch 4: loss 0.0797, validation accuracy 0.9584
+
+== Full articles ==
+Accuracy: 0.9739
+              precision    recall  f1-score   support
+
+        Fake       0.97      0.97      0.97      3491
+        Real       0.98      0.97      0.98      4239
+
+    accuracy                           0.97      7730
+   macro avg       0.97      0.97      0.97      7730
+weighted avg       0.97      0.97      0.97      7730
+Confusion matrix:
+[[3397   94]
+ [ 108 4131]]
+
+== Headlines only ==
+Accuracy: 0.9433
+              precision    recall  f1-score   support
+
+        Fake       0.95      0.92      0.94      3491
+        Real       0.94      0.96      0.95      4239
+
+    accuracy                           0.94      7730
+   macro avg       0.94      0.94      0.94      7730
+weighted avg       0.94      0.94      0.94      7730
+Confusion matrix:
+[[3227  264]
+ [ 174 4065]]
