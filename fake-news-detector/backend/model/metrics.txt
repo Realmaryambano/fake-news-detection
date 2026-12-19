@@ -1,0 +1,28 @@
+
+== Full articles ==
+Accuracy: 0.9829
+              precision    recall  f1-score   support
+
+        Fake       0.99      0.97      0.98      3491
+        Real       0.98      0.99      0.98      4239
+
+    accuracy                           0.98      7730
+   macro avg       0.98      0.98      0.98      7730
+weighted avg       0.98      0.98      0.98      7730
+Confusion matrix (rows=actual):
+[[3390  101]
+ [  31 4208]]
+
+== Headlines only ==
+Accuracy: 0.9414
+              precision    recall  f1-score   support
+
+        Fake       0.95      0.92      0.93      3491
+        Real       0.93      0.96      0.95      4239
+
+    accuracy                           0.94      7730
+   macro avg       0.94      0.94      0.94      7730
+weighted avg       0.94      0.94      0.94      7730
+Confusion matrix (rows=actual):
+[[3208  283]
+ [ 170 4069]]
