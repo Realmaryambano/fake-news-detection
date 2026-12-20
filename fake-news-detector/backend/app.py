@@ -22,6 +22,7 @@ if (MODELS / "bilstm.pt").exists():
     deep.eval()
 
 @app.get("/")
+@app.get("/api/status")
 def health():
     return jsonify(status="ok", bilstm=deep is not None, logistic=baseline is not None)
 
