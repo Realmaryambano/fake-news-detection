@@ -13,27 +13,27 @@ I built this end to end on my own: data preparation, model training, the API and
 ### 1. Overview dashboard
 The first page, showing the system status, available models and session summary.
  
-![Overview dashboard](docs/screenshots/screenshot-1.png)
+![Overview dashboard](fake-news-detector/screenshots/screenshot-1.png)
  
 ### 2. Analyse news: entering text
 The user pastes a headline or article and chooses a model.
  
-![Analyse news page](docs/screenshots/screenshot-2.png)
+![Analyse news page](fake-news-detector/screenshots/screenshot-2.png)
  
 ### 3. Result: Real news
 The predicted label with a confidence score.
  
-![Real news result](docs/screenshots/screenshot-3.png)
+![Real news result](fake-news-detector/screenshots/screenshot-3.png)
  
 ### 4. Result: Fake news
 The same screen for a sensational, clickbait-style article.
  
-![Fake news result](docs/screenshots/screenshot-4.png)
+![Fake news result](fake-news-detector/screenshots/screenshot-4.png)
  
 ### 5. Analysis history and model performance
 Past analyses from the session, and how each model performed on the test data.
  
-![History and model performance](docs/screenshots/screenshot-5.png)
+![History and model performance](fake-news-detector/screenshots/screenshot-5.png)
  
 ---
  
