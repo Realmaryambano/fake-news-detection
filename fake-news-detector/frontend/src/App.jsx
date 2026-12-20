@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 
 const API = import.meta.env.VITE_API_URL || "http://localhost:5000";
@@ -691,15 +690,15 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      <Sidebar />
+      {Sidebar()}
       <main className="main-area">
-        <Topbar />
+        {Topbar()}
         <div className="page-content">
-          {page === "dashboard" && <Dashboard />}
-          {page === "detect" && <Detect />}
-          {page === "history" && <History />}
-          {page === "models" && <Models />}
-          {page === "explain" && <Explain />}
+          {page === "dashboard" && Dashboard()}
+          {page === "detect" && Detect()}
+          {page === "history" && History()}
+          {page === "models" && Models()}
+          {page === "explain" && Explain()}
           <footer className="footer">
             <span>FAKE NEWS DETECTION AI</span>
             <span>NEWS INTELLIGENCE / MACHINE LEARNING RESEARCH</span>
