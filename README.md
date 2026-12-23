@@ -180,7 +180,7 @@ Paste these into the **Analyse news** page. They are examples I wrote in the sty
 1. BREAKING: Senator Caught Hiding Secret Documents That Media Doesn't Want You To See
 2. SHOCKING VIDEO: Protesters Paid Millions By Billionaire To Riot In Major Cities, Insider Reveals
 3. Leaked Emails PROVE Government Is Hiding The Real Reason Behind Gas Prices
-4. URGENT: Share Before They Delete This! Federal Agents Raid Home Of Outspoken Activist
+4. URGENT CLICK: Share Before They Delete This! Federal Agents Raid Home Of Outspoken Activist have paid 200 dollars. CLICK TO KNOW MORE
 
 **Real-style examples**
 
